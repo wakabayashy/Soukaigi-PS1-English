@@ -1,2 +1,32 @@
-# Soukaigi-PS1-English
-English translation and editing project for Soukaigi on PlayStation 1.
+# Soukaigi — PlayStation English Translation
+
+> **Status: English translation and editing in progress — early development.**
+
+An English localization project for **Soukaigi** on the original PlayStation.
+
+Initial in-game logo and title-screen work is already visible. The wider translation and editing work is ongoing.
+
+## Current Status
+
+- **Platform:** PlayStation (PS1)
+- **Project:** English translation and editing
+- **Initial in-game work:** Logo/title-screen work completed and visible
+- **Translation and editing:** In progress
+- **Beta testing:** Not started
+- **Public release:** Not announced
+
+This project is at an early stage. Please be patient; further screenshots and progress updates will follow as the work advances.
+
+## Community and Project Links
+
+- [All my translation projects](https://github.com/wakabayashy/wakabayashy)
+- [RetroGameTalk project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
+- **Discord:** https://discord.gg/qf33SZmpn
+
+## Credits
+
+**Project, translation, editing and integration:** wakabayashy
+
+## Disclaimer
+
+This is an unofficial fan translation project. No original game files, disc images or copyrighted assets are distributed. Please use your own legally obtained copy.
